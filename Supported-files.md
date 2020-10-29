@@ -32,5 +32,5 @@ Before parsing the NeTEx, you will need to do some fixes/changes to it.
 * Make sure NeTEx/xsd/siri_utility/siri_types-v2.0.xsd imports xml/xml.xsd from the correct folder. It should say "../wsdl/xml/xml.xsd" and not "../xml/xml.xsd" at the import.
 * Inside NeTEx/xsd/netex_service/netex_dataObjectRequest_service.xsd, remove each substitutionGroup="XXX"
 
-After that, zip the xsd folder and use the zipped file for parsing.  
+After that zip the xsd folder and use the zipped file for parsing.  
 See [here](https://github.com/NeTEx-CEN/NeTEx) for more information about NeTEx.
